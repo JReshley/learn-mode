@@ -1,10 +1,10 @@
 {
-  "name": "ai-assisted-project-marketplace",
+  "name": "learn-mode",
   "owner": { "name": "YOUR-GITHUB-USERNAME" },
   "description": "Claude Code plugin for building portfolio projects with AI while still learning to code and debug.",
   "plugins": [
     {
-      "name": "ai-assisted-project",
+      "name": "learn-mode",
       "source": "./",
       "description": "Spec-first, small-slice workflow with learn mode on by default."
     }

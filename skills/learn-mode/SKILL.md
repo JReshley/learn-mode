@@ -1,5 +1,5 @@
 ---
-name: ai-assisted-project
+name: learn-mode
 description: Use when the user starts, plans, builds, debugs or documents a learning or portfolio project with an AI coding agent, or says "learn mode" or "ship mode". Runs a spec-first, small-slice workflow with learn mode on by default, so the user writes and debugs the core code themselves and can explain every line in an interview.
 ---
 
