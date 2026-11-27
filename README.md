@@ -1,6 +1,6 @@
 # learn-mode
 
-A Claude Code plugin for building learning and portfolio projects with an AI coding agent, without letting the AI do all the thinking.
+Claude Code plugin for vibe coders who still want to learn to code. Claude gives you hints and waits for you to write the core code, then helps you find and fix bugs yourself. Ship mode writes the boilerplate.
 
 It runs a small, spec-first workflow (frame the problem → one-page spec → small slices → review every diff) with **learn mode on by default**:
 
@@ -15,7 +15,7 @@ The full guide it's based on (11 stages, templates, sample prompts, research sou
 In Claude Code, run:
 
 ```
-/plugin marketplace add YOUR-GITHUB-USERNAME/learn-mode
+/plugin marketplace add JReshley/learn-mode
 ```
 
 ```

@@ -1,6 +1,6 @@
 {
   "name": "learn-mode",
-  "owner": { "name": "YOUR-GITHUB-USERNAME" },
+  "owner": { "name": "JReshley" },
   "description": "Claude Code plugin for building portfolio projects with AI while still learning to code and debug.",
   "plugins": [
     {
